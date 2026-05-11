@@ -11,5 +11,8 @@
   "dependencies": {
     "@astrojs/node": "^9.4.6",
     "astro": "^5.14.4"
+  },
+  "devDependencies": {
+    "astro-eslint-parser": "^1.4.0"
   }
 }
